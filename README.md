@@ -7,7 +7,7 @@ It provides a centralized workspace for managing the job search process, from su
 ## Live Demo
 
 - **Live Application:** https://apply-wise-phi.vercel.app
-- **Backend API:** https://applywise-api-o2y9.onrender.com
+- **Backend API Health Check:** https://applywise-api-o2y9.onrender.com/api/health
 - **GitHub Repository:** https://github.com/sanskruti26005/ApplyWise
 
 **Deployment architecture:**
@@ -125,8 +125,9 @@ ApplyWise/
 ├── screenshot/
 │   ├── login.png
 │   ├── dashboard.png
-│   ├── applications.png
-│   └── email-draft.png
+│   ├── application.png
+│   ├── email_draft.png
+│   └── form.png
 │
 ├── .gitignore
 ├── eslint.config.js
@@ -381,7 +382,7 @@ The following activities describe the actual Code0 experience:
 
 - **GitHub:** https://github.com/sanskruti26005/ApplyWise
 - **Live Application:** https://apply-wise-phi.vercel.app
-- **Backend API:** https://applywise-api-o2y9.onrender.com
+- **Backend API Health Check:** https://applywise-api-o2y9.onrender.com/api/health
 
 ---
 
